@@ -3,7 +3,7 @@ export const companyData = {
     shortName: "MIS",
     fullName: "PT. Mitra Informatika Solusi",
     tagline: "Hardware • Software • Services",
-    logoSrc: "${import.meta.env.BASE_URL}/images/LogoPT.png", // contoh: "/images/logo-mis.png"
+    logoSrc: "${import.meta.env.BASE_URL}images/LogoPT.png", // contoh: "/images/logo-mis.png"
   },
 
   hero: {
@@ -19,7 +19,7 @@ export const companyData = {
       { label: "Pendekatan", value: "Enterprise Architecture" },
     ],
     image: {
-      src: "${import.meta.env.BASE_URL}/images/Hero.jpeg", // contoh: "/images/hero-enterprise.png"
+      src: "${import.meta.env.BASE_URL}images/Hero.jpeg", // contoh: "/images/hero-enterprise.png"
       label:
         "Hero Visual — Data Center & Network Topology (Light/Navy Enterprise)",
       ratio: "aspect-[16/10]",
@@ -41,7 +41,7 @@ export const companyData = {
       "Pemeliharaan Hardware & Software",
     ],
     image: {
-      src: "${import.meta.env.BASE_URL}/images/About.jpeg", // contoh: "/images/about-team.png"
+      src: "${import.meta.env.BASE_URL}images/About.jpeg", // contoh: "/images/about-team.png"
       label:
         "About Visual — Enterprise IT Engineering & Architecture Discussion",
       ratio: "aspect-[4/3]",
@@ -116,7 +116,7 @@ export const companyData = {
         title: "System Solution",
         summary:
           "Fondasi infrastruktur yang andal, aman, dan siap skalabilitas.",
-        imageSrc: "${import.meta.env.BASE_URL}/images/Server.jpeg", // contoh: "/images/service-system.png"
+        imageSrc: "${import.meta.env.BASE_URL}images/Server.jpeg", // contoh: "/images/service-system.png"
         imageLabel: "System Solution — Server Rack, Storage & Data Center",
         items: [
           "Server",
@@ -132,7 +132,7 @@ export const companyData = {
         title: "Software",
         summary:
           "Kapabilitas analitik, integrasi aplikasi, dan perlindungan data.",
-        imageSrc: "${import.meta.env.BASE_URL}/images/Software.jpeg", // contoh: "/images/service-software.png"
+        imageSrc: "${import.meta.env.BASE_URL}images/Software.jpeg", // contoh: "/images/service-software.png"
         imageLabel: "Software — Business Intelligence & Backup Architecture",
         items: [
           "Business Analytic",
@@ -148,7 +148,7 @@ export const companyData = {
         title: "Professional Services",
         summary:
           "Pendampingan menyeluruh dari konsultasi, implementasi, hingga pelatihan.",
-        imageSrc: "${import.meta.env.BASE_URL}/images/Consult.jpeg", // contoh: "/images/service-professional.png"
+        imageSrc: "${import.meta.env.BASE_URL}images/Consult.jpeg", // contoh: "/images/service-professional.png"
         imageLabel:
           "Professional Services — Consulting, Managed Service & Training",
         items: [
@@ -173,32 +173,32 @@ export const companyData = {
       {
         name: "Hewlett Packard Enterprise",
         short: "HPE",
-        logo: "${import.meta.env.BASE_URL}/images/HPE.jpeg",
+        logo: "${import.meta.env.BASE_URL}images/HPE.jpeg",
       },
       {
         name: "Lenovo",
         short: "LENOVO",
-        logo: "${import.meta.env.BASE_URL}/images/Lenovo.jpeg",
+        logo: "${import.meta.env.BASE_URL}images/Lenovo.jpeg",
       },
       {
         name: "Adobe",
         short: "ADOBE",
-        logo: "${import.meta.env.BASE_URL}/images/Adobe.jpeg",
+        logo: "${import.meta.env.BASE_URL}images/Adobe.jpeg",
       },
       {
         name: "Microsoft",
         short: "MICROSOFT",
-        logo: "${import.meta.env.BASE_URL}/images/Microsoft.jpeg",
+        logo: "${import.meta.env.BASE_URL}images/Microsoft.jpeg",
       },
       {
         name: "Dell Technologies",
         short: "DELL",
-        logo: "${import.meta.env.BASE_URL}/images/Dell.jpeg",
+        logo: "${import.meta.env.BASE_URL}images/Dell.jpeg",
       },
       {
         name: "Epson",
         short: "EPSON",
-        logo: "${import.meta.env.BASE_URL}/images/Epson.jpeg",
+        logo: "${import.meta.env.BASE_URL}images/Epson.jpeg",
       },
     ],
   },
