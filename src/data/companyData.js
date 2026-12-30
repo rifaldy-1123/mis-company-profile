@@ -3,7 +3,7 @@ export const companyData = {
     shortName: "MIS",
     fullName: "PT. Mitra Informatika Solusi",
     tagline: "Hardware • Software • Services",
-    logoSrc: null, // contoh: "/images/logo-mis.png"
+    logoSrc: "/images/LogoPT.png", // contoh: "/images/logo-mis.png"
   },
 
   hero: {
